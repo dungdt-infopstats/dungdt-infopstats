@@ -4,13 +4,13 @@
 ## 💫 About Me:
 <img align="right" height="180" src="https://i.pinimg.com/originals/85/be/94/85be94350b6cefd78140c8c8232c75e5.gif"  />
 
-- 🧠 **Main research topics:** *Speech Processing* and *Efficient LLMs*
+- 🧠 **Main research topics:** *Speech Language Models* and *AI4Sys*
 
 - 🌱 **Side research interests:** *Representation Learning* and *Information Theory*
 
 - 🔭 **Previous research area:** *LLM Multi-Agent*
 
-- ⚡ **Fun fact:** I’m most curious about the things I’m not good at, especially those that make me realize how little I actually know.
+- ⚡ **Fun fact:** I'm trying to apply first principles thinking to my research.
 
 - 📫 **Email:** [dungdt.research@gmail.com](mailto:dungdt.research@gmail.com)
 
