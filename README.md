@@ -10,7 +10,7 @@
 
 - 🔭 **Previous research area:** *LLM Multi-Agent*
 
-- ⚡ **Fun fact:** I'm trying to apply first principles thinking to my research.
+- ⚡ **Fun fact:** I'm trying to apply first principles thinking to my research
 
 - 📫 **Email:** [dungdt.research@gmail.com](mailto:dungdt.research@gmail.com)
 
