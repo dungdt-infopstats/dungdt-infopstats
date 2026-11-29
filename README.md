@@ -4,7 +4,7 @@
 ## 💫 About Me:
 <img align="right" height="180" src="https://i.pinimg.com/originals/85/be/94/85be94350b6cefd78140c8c8232c75e5.gif"  />
 
-- 🧠 **Main research topics:** *Speech Language Models* and *AI4Sys*
+- 🧠 **Main research topics:** *LLM-driven Discovery*, *Statistical Learning Theory* and *Speech Language Model Reasoning*
 
 - 🌱 **Side research interests:** *Representation Learning* and *Information Theory*
 
